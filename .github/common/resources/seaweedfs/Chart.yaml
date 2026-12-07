@@ -1,0 +1,28 @@
+# Copyright 2023-2026 Airbus, CS Group
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# Version of the SeaweedFS Helm chart deployed by deploy-seaweedfs.sh (S3 storage of the CI tests).
+#
+# This chart is never installed: it only declares SeaweedFS as a dependency so that Dependabot
+# (`helm` ecosystem, see .github/dependabot.yml) opens a pull request for each new SeaweedFS release.
+# deploy-seaweedfs.sh reads the version below and passes it to `helm install --version`.
+apiVersion: v2
+name: seaweedfs-version
+description: Declares the SeaweedFS Helm chart version used by deploy-seaweedfs.sh, updated by Dependabot
+type: application
+version: 0.0.0
+dependencies:
+  - name: seaweedfs
+    version: 4.48.0
+    repository: https://seaweedfs.github.io/seaweedfs/helm

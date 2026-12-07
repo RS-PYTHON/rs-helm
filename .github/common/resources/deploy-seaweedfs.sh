@@ -37,13 +37,22 @@ fi
 echo "Deploying seaweedfs with buckets:"
 printf '  %q\n' "${HELM_BUCKET_ARGS[@]}"
 
+# SeaweedFS Helm chart version, declared in seaweedfs/Chart.yaml next to this script and updated by Dependabot
+SEAWEEDFS_CHART_DIR="$(dirname "${BASH_SOURCE[0]}")/seaweedfs"
+SEAWEEDFS_VERSION=$(helm dependency list "${SEAWEEDFS_CHART_DIR}" | awk '$1 == "seaweedfs" { print $2 }')
+if [[ -z "${SEAWEEDFS_VERSION}" ]]; then
+  echo "ERROR: No seaweedfs dependency found in ${SEAWEEDFS_CHART_DIR}/Chart.yaml"
+  exit 1
+fi
+
 # Deploy seaweedfs
+echo "Deploying seaweedfs ${SEAWEEDFS_VERSION}"
 helm repo add seaweedfs https://seaweedfs.github.io/seaweedfs/helm
 helm repo update seaweedfs
 kubectl create namespace seaweedfs
 kubectl apply -f "${TEST_DIR}/seaweedfs-s3-secret.yaml"
 helm install seaweedfs seaweedfs/seaweedfs --namespace seaweedfs --wait --timeout=180s \
-  --version 4.48.0 \
+  --version "${SEAWEEDFS_VERSION}" \
   --set master.affinity="" \
   --set filer.affinity="" \
   --set volume.affinity="" \
