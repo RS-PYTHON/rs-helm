@@ -12,9 +12,6 @@ RS DPR SERVICE
 
 ## Values
 
-EOPF processing always uses Kubernetes Jobs. The former `processingJob.enabled`
-and `DPR_PROCESSING_IN_KUBERNETES_JOB` fallback switches are no longer used.
-
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
 | affinity | object | `{}` | Pod affinity |
