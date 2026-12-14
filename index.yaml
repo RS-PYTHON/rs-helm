@@ -14119,6 +14119,19 @@ entries:
     version: 1.0.0-a2
   - apiVersion: v1
     appVersion: v1.0a16
+    created: "2026-12-14T14:10:26.038508688Z"
+    description: MOCKUP STATION ADGS
+    digest: 7a482500f13052251962cec518258bb87b0e6d68376721dd991977c9736bc340
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: mockup-station-adgs
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/mockup-station-adgs-1.0.0-a16-ff64d23/mockup-station-adgs-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
+  - apiVersion: v1
+    appVersion: v1.0a16
     created: "2026-12-01T09:54:58.893189697Z"
     description: MOCKUP STATION ADGS
     digest: 50ed222a03d17b635694dcdff453e87e7c130700f3c92f7892b6e70b148da29e
@@ -26371,6 +26384,19 @@ entries:
     urls:
     - https://github.com/RS-PYTHON/rs-helm/releases/download/mockup-station-cadip-1.0.0-a2/mockup-station-cadip-1.0.0-a2.tgz
     version: 1.0.0-a2
+  - apiVersion: v1
+    appVersion: v1.0a16
+    created: "2026-12-14T14:10:26.275314588Z"
+    description: MOCKUP STATION CADIP
+    digest: c2f73f3d71facd2913138ecb95a07b8d4a3d8a8a17b5c3ef2784ce60a5ae8b5f
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: mockup-station-cadip
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/mockup-station-cadip-1.0.0-a16-ff64d23/mockup-station-cadip-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
   - apiVersion: v1
     appVersion: v1.0a16
     created: "2026-12-01T09:54:59.049889836Z"
@@ -40249,6 +40275,19 @@ entries:
     version: 1.0.0-a2
   - apiVersion: v1
     appVersion: v1.0a16
+    created: "2026-12-14T14:10:26.530469919Z"
+    description: MOCKUP STATION LTA
+    digest: 77ecefe69c539151509ff5271fd563d64904a4b94570f0394a9500e04117cace
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: mockup-station-lta
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/mockup-station-lta-1.0.0-a16-ff64d23/mockup-station-lta-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
+  - apiVersion: v1
+    appVersion: v1.0a16
     created: "2026-12-01T09:54:59.185883147Z"
     description: MOCKUP STATION LTA
     digest: 1f4fdff1dbbf15d58f63949e363c383e9e39a04ecb4057150cdb371729f2b33e
@@ -51663,6 +51702,18 @@ entries:
     version: 1.0.0-a2
   - apiVersion: v1
     appVersion: v1.0a16
+    created: "2026-12-14T14:10:26.834792606Z"
+    description: MOCKUP STATION PRIP
+    digest: b5162f2a9852869772693d8fa4e77db293681a3470b818755f0d3b0f77faa34e
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: mockup-station-prip
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/mockup-station-prip-1.0.0-a16-ff64d23/mockup-station-prip-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
+  - apiVersion: v1
+    appVersion: v1.0a16
     created: "2026-12-01T09:54:59.36378714Z"
     description: MOCKUP STATION PRIP
     digest: f90d5598e4f54fb35ba8fa53135fe1215f912e2fd1454782ed0205b3cef3f253
@@ -58328,6 +58379,19 @@ entries:
     urls:
     - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-catalog-staging-configmap-1.0.0-a2/rs-catalog-staging-configmap-1.0.0-a2.tgz
     version: 1.0.0-a2
+  - apiVersion: v1
+    appVersion: v1.0a16
+    created: "2026-12-14T14:10:27.055769722Z"
+    description: RS SERVER STORAGE CONFIGMAP
+    digest: 4539e2c6effc9f4d12f73b92c222e1e180d66609b0762d5c463b3d95b9bfb256
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: rs-catalog-staging-configmap
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-catalog-staging-configmap-1.0.0-a16-ff64d23/rs-catalog-staging-configmap-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
   - apiVersion: v1
     appVersion: v1.0a16
     created: "2026-12-01T09:54:59.495156329Z"
@@ -66496,6 +66560,19 @@ entries:
     urls:
     - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-dpr-service-1.0.0-a2/rs-dpr-service-1.0.0-a2.tgz
     version: 1.0.0-a2
+  - apiVersion: v1
+    appVersion: v1.0a16
+    created: "2026-12-14T14:10:27.289864856Z"
+    description: RS DPR SERVICE
+    digest: 2628399b8ac762dbf2169a085580132e616848a301039df723beabfb15dbd414
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: rs-dpr-service
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-dpr-service-1.0.0-a16-ff64d23/rs-dpr-service-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
   - apiVersion: v1
     appVersion: v1.0a16
     created: "2026-12-01T09:54:59.644422268Z"
@@ -78379,6 +78456,19 @@ entries:
     urls:
     - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-adgs-1.0.0-a2/rs-server-adgs-1.0.0-a2.tgz
     version: 1.0.0-a2
+  - apiVersion: v1
+    appVersion: v1.0a16
+    created: "2026-12-14T14:10:27.509646005Z"
+    description: RS SERVER ADGS
+    digest: f306905ffb6e038edf6993a0c00c4f3fd691f630a78589173451169fc431121c
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: rs-server-adgs
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-adgs-1.0.0-a16-ff64d23/rs-server-adgs-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
   - apiVersion: v1
     appVersion: v1.0a16
     created: "2026-12-01T09:54:59.82589349Z"
@@ -90635,6 +90725,19 @@ entries:
     version: 1.0.0-a2
   - apiVersion: v1
     appVersion: v1.0a16
+    created: "2026-12-14T14:10:27.731939382Z"
+    description: RS SERVER CADIP
+    digest: 17415fc3ac40a6e234938736ed127336ea1263fffea0e5d52249f0a9d80b0f40
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: rs-server-cadip
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-cadip-1.0.0-a16-ff64d23/rs-server-cadip-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
+  - apiVersion: v1
+    appVersion: v1.0a16
     created: "2026-12-01T09:54:59.974030844Z"
     description: RS SERVER CADIP
     digest: a319b67dd13cd87250094b06e7bc0f52dfe1e67ce0468c50c25a7d98a9508c10
@@ -102887,6 +102990,19 @@ entries:
     urls:
     - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-catalog-1.0.0-a2/rs-server-catalog-1.0.0-a2.tgz
     version: 1.0.0-a2
+  - apiVersion: v1
+    appVersion: v1.0a16
+    created: "2026-12-14T14:10:27.946060999Z"
+    description: RS SERVER CATALOG
+    digest: bff38b0f7f7c42bd708bdd767db0c89feb00f3732df4b2852716db2d692e1a10
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: rs-server-catalog
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-catalog-1.0.0-a16-ff64d23/rs-server-catalog-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
   - apiVersion: v1
     appVersion: v1.0a16
     created: "2026-12-01T09:55:00.100834322Z"
@@ -123823,6 +123939,19 @@ entries:
     version: 1.0.0-a2
   - apiVersion: v1
     appVersion: v1.0a16
+    created: "2026-12-14T14:10:28.17316516Z"
+    description: RS SERVER FRONTEND
+    digest: 1c8fc196a8a686c4f3c044dbd10c1cbe6ac983fd1d235c4480ccf64a3f856da1
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: rs-server-frontend
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-frontend-1.0.0-a16-ff64d23/rs-server-frontend-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
+  - apiVersion: v1
+    appVersion: v1.0a16
     created: "2026-12-01T09:55:00.233618539Z"
     description: RS SERVER FRONTEND
     digest: cb7b098876b66b52bafa4050d2e93fdf9670be309ff2a9a246694a572f642917
@@ -133609,6 +133738,19 @@ entries:
     version: 1.0.0-a6-194be2a
   - apiVersion: v1
     appVersion: v1.0a16
+    created: "2026-12-14T14:10:28.410593036Z"
+    description: RS Object Storage Access Manager
+    digest: 58fed73ebee09a40c5323d615f1111c21df2d25c23969bb8ef1a795b49624831
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: rs-server-osam
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-osam-1.0.0-a16-ff64d23/rs-server-osam-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
+  - apiVersion: v1
+    appVersion: v1.0a16
     created: "2026-12-01T09:55:00.386688064Z"
     description: RS Object Storage Access Manager
     digest: 42eda6412595c506489daf3adbd20556d7cc7281cf0cbb73a40d5827d50bcce5
@@ -139965,6 +140107,19 @@ entries:
     urls:
     - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-prip-1.0.0-a2/rs-server-prip-1.0.0-a2.tgz
     version: 1.0.0-a2
+  - apiVersion: v1
+    appVersion: v1.0a16
+    created: "2026-12-14T14:10:28.676902309Z"
+    description: RS SERVER PRIP
+    digest: 3cf05d674804ee7716c78bc67a684422d5f1f92808a36abd9863fdf15389d344
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: rs-server-prip
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-prip-1.0.0-a16-ff64d23/rs-server-prip-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
   - apiVersion: v1
     appVersion: v1.0a16
     created: "2026-12-01T09:55:00.522346413Z"
@@ -146635,6 +146790,19 @@ entries:
     urls:
     - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-staging-1.0.0-a2/rs-server-staging-1.0.0-a2.tgz
     version: 1.0.0-a2
+  - apiVersion: v1
+    appVersion: v1.0a16
+    created: "2026-12-14T14:10:28.89377837Z"
+    description: RS SERVER STAGING
+    digest: ab2dcb55fa5c3a5017c73694a62aa7c8e5785e9e3af1904bd4484d20d6831841
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: rs-server-staging
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-staging-1.0.0-a16-ff64d23/rs-server-staging-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
   - apiVersion: v1
     appVersion: v1.0a16
     created: "2026-12-01T09:55:00.645520806Z"
@@ -158176,6 +158344,19 @@ entries:
     version: 1.0.0-a2
   - apiVersion: v1
     appVersion: v1.0a16
+    created: "2026-12-14T14:10:29.158175479Z"
+    description: RS SERVER STATION SECRETS
+    digest: a4d3abfa9f20caa646ec1c3f17ccb6aea1fee938f76dbb074d732e1349e5b9e6
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: rs-server-station-secrets
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/rs-server-station-secrets-1.0.0-a16-ff64d23/rs-server-station-secrets-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
+  - apiVersion: v1
+    appVersion: v1.0a16
     created: "2026-12-01T09:55:00.790244609Z"
     description: RS SERVER STATION SECRETS
     digest: bf04bb2870f27db6fce9e42d7e3b0c7ad437c21ca9531d41ecb01c2bf7cb7102
@@ -169079,6 +169260,19 @@ entries:
     version: 1.0.0-a2
   - apiVersion: v1
     appVersion: v1.0a16
+    created: "2026-12-14T14:10:29.402664331Z"
+    description: STAC BROWSER
+    digest: 593e533cd3f679ae8bf3316b2fc033b2d792cd0aef48f9a63d462128f66d8268
+    icon: https://raw.githubusercontent.com/RS-PYTHON/RS-PYTHON.github.io/refs/heads/main/assets/logo/logo.jpg
+    maintainers:
+    - name: RS-PYTHON
+      url: https://github.com/RS-PYTHON/rs-helm
+    name: stac-browser
+    urls:
+    - https://github.com/RS-PYTHON/rs-helm/releases/download/stac-browser-1.0.0-a16-ff64d23/stac-browser-1.0.0-a16-ff64d23.tgz
+    version: 1.0.0-a16-ff64d23
+  - apiVersion: v1
+    appVersion: v1.0a16
     created: "2026-12-01T09:55:00.915432111Z"
     description: STAC BROWSER
     digest: de0468514cf0dd3d31644adac7bd608fea00fed09a0d7b1f58cf47e91fea72e1
@@ -175569,4 +175763,4 @@ entries:
     urls:
     - https://github.com/RS-PYTHON/rs-helm/releases/download/stac-browser-0.2.0-a10/stac-browser-0.2.0-a10.tgz
     version: 0.2.0-a10
-generated: "2026-12-11T09:21:24.0703289Z"
+generated: "2026-12-14T14:10:29.429315366Z"
