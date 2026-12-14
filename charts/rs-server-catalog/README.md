@@ -1,6 +1,6 @@
 # rs-server-catalog
 
-![Version: 0.1.0-a15](https://img.shields.io/badge/Version-0.1.0--a15-informational?style=flat-square) ![AppVersion: v1.0a15](https://img.shields.io/badge/AppVersion-v1.0a15-informational?style=flat-square)
+![Version: 0.1.0-a16](https://img.shields.io/badge/Version-0.1.0--a16-informational?style=flat-square) ![AppVersion: v1.0a16](https://img.shields.io/badge/AppVersion-v1.0a16-informational?style=flat-square)
 
 RS SERVER CATALOG
 
@@ -39,7 +39,7 @@ RS SERVER CATALOG
 | auth.secret.oidc_realm | string | `"rspy"` | OIDC Realm |
 | cors.credentials | bool | `true` | Set to true to enable credentials via CORS requests. Note that you'll need to set CORS_ORIGINS to something other than *, because credentials are disallowed for wildcard CORS origins. |
 | cors.headers | string | `"*"` | If CORS credentials are true and you're using an Authorization header, set this to Content-Type,Authorization. Alternatively, you can allow all headers by setting this to *. |
-| cors.methods | string | `"GET,POST,OPTIONS"` | A list of HTTP methods that should be allowed for cross-origin requests. Defaults to "GET,POST,OPTIONS" |
+| cors.methods | string | `"GET,POST,PUT,PATCH,DELETE,OPTIONS"` | A list of HTTP methods allowed for cross-origin requests, including STAC Browser management actions. |
 | cors.origins | string | `"https://stac-browser-catalog.subdomain.example.com,http://localhost:8080"` | A list of origins that should be permitted to make cross-origin requests. Needed for STAC Browser |
 | gatewayapi.enabled | bool | `false` | Enabled/Disable Gateway API |
 | gatewayapi.host | string | `"subdomain.example.com"` | HTTPRoute host name |
@@ -51,7 +51,7 @@ RS SERVER CATALOG
 | image.name | string | `"rs-server-catalog"` | Image name |
 | image.registry | string | `"ghcr.io"` | Image registry |
 | image.repository | string | `"rs-python"` | Image repository |
-| image.version | string | `"latest"` | Image version, can be a tag or a digest |
+| image.version | string | `"1.0a16"` | Image version, can be a tag or a digest |
 | ingress.enabled | bool | `false` | Enabled/Disable ingress |
 | ingress.host | string | `"subdomain.example.com"` | Ingress host name |
 | ingress.issuer.name | string | `"letsencrypt-prod"` | Ingress Issuer name |
