@@ -13,6 +13,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 >- **Fixed** for any bug fixes.
 >- **Security** in case of vulnerabilities.
 
+## [1.0a17] - 2026-12-17
+
+### Changed
+
+- [PR#317](https://github.com/RS-PYTHON/rs-helm/pull/317) : Update latest version of image to 1.0a16
+
+### Fixed
+
+- [PR#316](https://github.com/RS-PYTHON/rs-helm/pull/316) : Update version of STAC browser in Helm chart to v5.2.1
+
 ## [1.0a16] - 2026-11-23
 
 ### Added
