@@ -208,3 +208,9 @@ processors:
     - s3_l1olci
     - s3_l2olci
     # - mockup
+
+processingJob:
+  # -- Secret with the S3_ACCESSKEY and S3_SECRETKEY keys of the processing Jobs. Default: the obs secret of this chart.
+  s3SecretName: ""
+  # -- Processing Job configuration, replacing the whole default file of rs-dpr-service (config/processing_job.yaml). Set shared driver resources in template.spec.template.spec.containers. Default for every processor: requests 500m CPU / 4Gi memory, limits 1 CPU / 4Gi memory. Empty: use the default file.
+  config: {}

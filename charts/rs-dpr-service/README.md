@@ -72,6 +72,8 @@ RS DPR SERVICE
 | probe.startup.periodSeconds | int | `2` | periodSeconds for the liveness probe |
 | probe.startup.port | int | `8000` | Port for the liveness probe |
 | probe.startup.timeoutSeconds | int | `1` | timeoutSeconds for the liveness probe |
+| processingJob.config | object | `{}` | Processing Job configuration, replacing the whole default file of rs-dpr-service (config/processing_job.yaml). Set shared driver resources in template.spec.template.spec.containers. Default for every processor: requests 500m CPU / 4Gi memory, limits 1 CPU / 4Gi memory. Empty: use the default file. |
+| processingJob.s3SecretName | string | `""` | Secret with the S3_ACCESSKEY and S3_SECRETKEY keys of the processing Jobs. Default: the obs secret of this chart. |
 | processors.enabled | list | `["conv_safe_zarr","s1_l0","s3_l0","s1_ard","s3_l1olci","s3_l2olci"]` | List of DPR processors exposed/enabled by rs-dpr-service. |
 | replicaCount | int | `1` | Number of replicas for the deployment |
 | resources.limit.cpu | string | `"500m"` | Pod CPU limit |

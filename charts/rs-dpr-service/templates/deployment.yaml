@@ -35,7 +35,9 @@ spec:
       labels:
         {{- include "mychart.selectorLabels" . | nindent 8 }}
     spec:
-      automountServiceAccountToken: false
+      # Token used by rs-dpr-service to create the processing Jobs, see rbac.yaml
+      serviceAccountName: {{ .Release.Name }}
+      automountServiceAccountToken: true
       terminationGracePeriodSeconds: 30
       {{- with .Values.initContainers }}
       initContainers:
@@ -94,8 +96,22 @@ spec:
           value: {{ .Values.otel.trace_body | quote }}
         - name: DPR_ENABLED_PROCESSORS
           value:  {{ join "," .Values.processors.enabled | quote }}
+        - name: DPR_PROCESSING_JOB_NAMESPACE
+          value: {{ .Values.namespace }}
+        - name: DPR_PROCESSING_JOB_S3_SECRET
+          value: {{ .Values.processingJob.s3SecretName | default (printf "%s-obs" .Release.Name) }}
+        {{- if .Values.processingJob.config }}
+        - name: DPR_PROCESSING_JOB_CONFIG
+          value: /etc/rs-dpr-service/processing_job.yaml
+        {{- end }}
         securityContext:
           privileged: false
+        {{- if .Values.processingJob.config }}
+        volumeMounts:
+        - name: processing-job-config
+          mountPath: /etc/rs-dpr-service
+          readOnly: true
+        {{- end }}
         {{ if .Values.probe }}
         {{ if .Values.probe.startup }}
         startupProbe:
@@ -131,6 +147,12 @@ spec:
       - name:  {{ .Values.image.imagePullSecrets }}
       {{ end }}
       {{ end }}
+      {{- if .Values.processingJob.config }}
+      volumes:
+      - name: processing-job-config
+        configMap:
+          name: {{ .Release.Name }}-processing-job
+      {{- end }}
       restartPolicy: Always
       securityContext: {}
       {{- with .Values.affinity }}
