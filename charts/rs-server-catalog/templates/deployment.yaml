@@ -84,6 +84,12 @@ spec:
           value: "0.0.0.0"
         - name: APP_PORT
           value: "8000"
+        - name: RELOAD
+          value: {{ .Values.app.reload | quote }}
+        - name: WEB_CONCURRENCY
+          value: {{ .Values.app.webConcurrency | quote }}
+        - name: RSPY_LOG_LEVEL
+          value: {{ .Values.app.logLevel | quote }}
         - name: PGUSER
           value: {{ .Values.postgres.secret.user }}
         - name: PGPASSWORD
@@ -105,9 +111,9 @@ spec:
         - name: GDAL_DISABLE_READDIR_ON_OPEN
           value: EMPTY_DIR
         - name: DB_MIN_CONN_SIZE
-          value: "1"
+          value: {{ .Values.postgres.dbMinConnSize | quote }}
         - name: DB_MAX_CONN_SIZE
-          value: "1"
+          value: {{ .Values.postgres.dbMaxConnSize | quote }}
         - name: USE_API_HYDRATE
           value: "false"
         - name: ENABLE_TRANSACTIONS_EXTENSIONS

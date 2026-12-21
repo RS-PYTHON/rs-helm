@@ -58,6 +58,12 @@ app:
   endpointOsam: https://subdomain.example.com/osam
   # -- Maximum number of workers for the catalog - publish task. Default: 6
   publishCheckMaxWorkers: 6
+  # -- Application log level (RSPY_LOG_LEVEL)
+  logLevel: INFO
+  # -- Enable Uvicorn auto-reload (keep false in production)
+  reload: false
+  # -- Number of Uvicorn worker processes (WEB_CONCURRENCY)
+  webConcurrency: 1
 
 obs:
   # -- URL of the object storage service endpoint
@@ -89,6 +95,10 @@ postgres:
   db: catalog
   # -- PostgreSQL service URL
   host: cnpgstac-rw.database.svc.cluster.local
+  # -- Minimum PostgreSQL connection pool size (per read/write pool)
+  dbMinConnSize: 1
+  # -- Maximum PostgreSQL connection pool size (per read/write pool)
+  dbMaxConnSize: 10
   secret:
     # -- Username to authenticate with the PostgreSQL service
     user: catalog
@@ -150,12 +160,12 @@ resources:
     # -- Pod memory request
     ram: "256Mi"
     # -- Pod CPU request
-    cpu: "100m"
+    cpu: "250m"
   limit:
     # -- Pod memory limit
     ram: "1000Mi"
     # -- Pod CPU limit
-    cpu: "500m"
+    cpu: "1"
 
 probe:
   startup:
