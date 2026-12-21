@@ -21,6 +21,7 @@ RS SERVER CATALOG
 | app.dataLifecyclePeriod | int | `86400` | Period in seconds between two data lifecycle cleaning tasks. If <0, the task is deactivated. Default: 24 hours |
 | app.docsUrl | string | `"/catalog/api.html"` | URL of FastAPI Swagger UI |
 | app.endpointOsam | string | `"https://subdomain.example.com/osam"` | URL of OSAM service |
+| app.logLevel | string | `"INFO"` | Application log level (RSPY_LOG_LEVEL) |
 | app.metadata.description | string | `"STAC catalog of Copernicus Reference System Python"` | update the catalog metadata description parameter over the default one received from the pystac client |
 | app.metadata.id | string | `"rs-python"` | update the catalog metadata id parameter over the default one received from the pystac client |
 | app.metadata.title | string | `"RS-PYTHON STAC Catalog"` | update the catalog metadata title parameter over the default one received from the pystac client |
@@ -30,8 +31,10 @@ RS SERVER CATALOG
 | app.prefixPath | string | `"/catalog"` | The path prefix for the underlying FastAPI router |
 | app.presignedUrlExpirationTime | int | `1800` | Presigned URL expiration time in seconds. 30 min by default |
 | app.publishCheckMaxWorkers | int | `6` | Maximum number of workers for the catalog - publish task. Default: 6 |
+| app.reload | bool | `false` | Enable Uvicorn auto-reload (keep false in production) |
 | app.uacHomeUrl | string | `"https://apikeymanager.subdomain.example.com/docs"` | URL of the API Key Manager home page (public) |
 | app.uacURL | string | `"http://apikeymanager.processing.svc.cluster.local:8000/auth/check_key"` | URL of the API Key Manager service |
+| app.webConcurrency | int | `1` | Number of Uvicorn worker processes (WEB_CONCURRENCY) |
 | auth.secret.cookie_secret | string | `""` | Random string used to encode cookie-based HTTP sessions in SessionMiddleware |
 | auth.secret.oidc_client_id | string | `"apikeymanager"` | OIDC CLient ID |
 | auth.secret.oidc_client_secret | string | `""` | OIDC Secret used to sync user info from Keycloak |
@@ -66,6 +69,8 @@ RS SERVER CATALOG
 | otel.trace_body | bool | `false` | Trace request bodies and response contents with OpenTelemetry ? |
 | otel.trace_headers | bool | `false` | Trace request headers with OpenTelemetry ? |
 | postgres.db | string | `"catalog"` | PostgreSQL database name |
+| postgres.dbMaxConnSize | int | `10` | Maximum PostgreSQL connection pool size (per read/write pool) |
+| postgres.dbMinConnSize | int | `1` | Minimum PostgreSQL connection pool size (per read/write pool) |
 | postgres.host | string | `"cnpgstac-rw.database.svc.cluster.local"` | PostgreSQL service URL |
 | postgres.port | string | `"5432"` | PostgreSQL port |
 | postgres.secret.pass | string | `"password"` | Password to authenticate with the PostgreSQL service |
@@ -86,9 +91,9 @@ RS SERVER CATALOG
 | probe.startup.port | int | `8000` | Port for the liveness probe |
 | probe.startup.timeoutSeconds | int | `1` | timeoutSeconds for the liveness probe |
 | replicaCount | int | `1` | Number of replicas for the deployment |
-| resources.limit.cpu | string | `"500m"` | Pod CPU limit |
+| resources.limit.cpu | string | `"1"` | Pod CPU limit |
 | resources.limit.ram | string | `"1000Mi"` | Pod memory limit |
-| resources.request.cpu | string | `"100m"` | Pod CPU request |
+| resources.request.cpu | string | `"250m"` | Pod CPU request |
 | resources.request.ram | string | `"256Mi"` | Pod memory request |
 | service.port | int | `8080` | Port for the service |
 | tempo.endpoint | string | `"http://alloy.monitoring.svc.cluster.local:4317"` | Grafana tempo endpoint. |
