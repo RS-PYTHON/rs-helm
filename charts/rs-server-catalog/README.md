@@ -86,7 +86,7 @@ RS SERVER CATALOG
 | probe.startup.port | int | `8000` | Port for the liveness probe |
 | probe.startup.timeoutSeconds | int | `1` | timeoutSeconds for the liveness probe |
 | replicaCount | int | `1` | Number of replicas for the deployment |
-| resources.limit.cpu | string | `"500m"` | Pod CPU limit |
+| resources.limit.cpu | string | `"1"` | Pod CPU limit; 1 CPU reduced throttling in the RSPY-1311 load test (2000 requests in parallel, all good) |
 | resources.limit.ram | string | `"1000Mi"` | Pod memory limit |
 | resources.request.cpu | string | `"100m"` | Pod CPU request |
 | resources.request.ram | string | `"256Mi"` | Pod memory request |
